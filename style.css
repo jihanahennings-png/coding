@@ -1,0 +1,23 @@
+a {
+  background-color: #e4f1fa;
+  border: 1px solid #000;
+}
+body {
+background-color: #fffef0
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  text-align: center;
+
+  justify-content: start; 
+}
+.cookie-item img {
+  width: 250px;      
+  height: 250px;     
+  object-fit: cover; 
+  border-radius: 10px; 
+}
+
